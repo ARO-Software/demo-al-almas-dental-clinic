@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script>document.documentElement.className += " js";</script>
+<title>Al Almas Dental Clinic — Ajman, UAE</title>
+<meta name="description" content="Al Almas Dental Clinic in Al Rashidiya 1, Ajman. General dentistry, hygiene, restorations, crowns, root canal treatment and whitening. Book an appointment on WhatsApp.">
+<meta name="theme-color" content="#14312A">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Al Almas Dental Clinic — Ajman, UAE">
+<meta property="og:description" content="Dental care in a calm, light-filled clinic in Al Rashidiya 1, Ajman. Book on WhatsApp.">
+<meta property="og:image" content="assets/treatment-room-1280.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' fill='%2314312A'/%3E%3Cpath d='M12 3.2 21 9.6 12 20.8 3 9.6z' fill='none' stroke='%23C79A63' stroke-width='1.3' stroke-linejoin='round'/%3E%3Cpath d='M3 9.6h18M12 3.2 8.6 9.6 12 20.8 15.4 9.6z' fill='none' stroke='%23C79A63' stroke-width='0.9' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..600&family=Manrope:wght@400..700&family=Reem+Kufi:wght@400..600&display=swap">
+<style>
+/* ============ tokens ============ */
+:root{
+  --ink:#14312A;
+  --ink-2:#2C4941;
+  --body:#3B534C;
+  --muted:#556A62;
+  --base:#FAF8F4;
+  --paper:#FFFFFF;
+  --sage:#EDF1EC;
+  --sage-2:#E0EAE2;
+  --brass:#B08553;
+  --brass-d:#8A6437;
+  --line:rgba(20,49,42,.14);
+  --line-soft:rgba(20,49,42,.08);
+  --pad:22px;
+  --maxw:1180px;
+  --hdr:64px;
+  --r:14px;
+  --ease:cubic-bezier(.22,.61,.36,1);
+  --serif:"Fraunces",ui-serif,Georgia,"Times New Roman",serif;
+  --sans:"Manrope",ui-sans-serif,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --arab:"Reem Kufi","Noto Kufi Arabic",ui-sans-serif,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{
+  margin:0;background:var(--base);color:var(--body);
+  font-family:var(--sans);font-weight:400;font-size:clamp(15.5px,1.1vw + 13px,17px);
+  line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden;
+}
+img,iframe{max-width:100%;display:block}
+img{height:auto}
+a{color:inherit}
+h1,h2,h3{
+  font-family:var(--serif);font-weight:400;color:var(--ink);
+  font-variation-settings:"SOFT" 0,"WONK" 0,"opsz" 144;
+  line-height:1.08;letter-spacing:-.015em;margin:0;text-wrap:balance;
+}
+p{margin:0}
+.wrap{width:100%;max-width:var(--maxw);margin-inline:auto;padding-inline:var(--pad)}
+section{scroll-margin-top:calc(var(--hdr) + 10px)}
+.eyebrow{
+  font-size:.72rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--brass-d);margin:0 0 14px;display:flex;align-items:center;gap:10px;
+}
+.eyebrow{flex-wrap:wrap;row-gap:4px}
+.eyebrow::before{content:"";width:26px;height:1px;background:var(--brass);flex:none;align-self:center}
+.eyebrow .sep{opacity:.45;font-weight:400}
+.eyebrow .ar{text-transform:none;letter-spacing:0;font-size:.92rem}
+.ar{font-family:var(--arab);font-weight:500;letter-spacing:0}
+.lede{font-size:clamp(1rem,.5vw + .92rem,1.14rem);color:var(--ink-2);line-height:1.62}
+
+/* ============ buttons ============ */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  min-height:52px;padding:0 24px;border-radius:999px;border:1px solid transparent;
+  font-family:var(--sans);font-size:.95rem;font-weight:600;letter-spacing:.005em;
+  text-decoration:none;cursor:pointer;
+  transition:transform .35s var(--ease),background-color .35s var(--ease),color .35s var(--ease),box-shadow .35s var(--ease),border-color .35s var(--ease);
+  will-change:transform;
+}
+.btn svg{flex:none}
+.btn-p{background:var(--ink);color:#FCFBF8;box-shadow:0 1px 2px rgba(20,49,42,.16)}
+.btn-p:hover{background:#0D241E;transform:translateY(-2px);box-shadow:0 10px 24px -12px rgba(20,49,42,.6)}
+.btn-s{background:transparent;color:var(--ink);border-color:var(--line)}
+.btn-s:hover{border-color:var(--ink);transform:translateY(-2px);background:rgba(20,49,42,.04)}
+.btn-l{background:#FCFBF8;color:var(--ink)}
+.btn-l:hover{background:#fff;transform:translateY(-2px);box-shadow:0 12px 28px -14px rgba(0,0,0,.6)}
+.btn-o{background:transparent;color:#FCFBF8;border-color:rgba(252,251,248,.38)}
+.btn-o:hover{border-color:#FCFBF8;background:rgba(252,251,248,.09);transform:translateY(-2px)}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+
+/* ============ header ============ */
+.hdr{
+  position:fixed;inset:0 0 auto;z-index:60;height:var(--hdr);
+  display:flex;align-items:center;
+  background:rgba(250,248,244,0);border-bottom:1px solid transparent;
+  transition:background-color .4s var(--ease),border-color .4s var(--ease),height .4s var(--ease),box-shadow .4s var(--ease);
+}
+.hdr .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.hdr.scrolled{background:rgba(250,248,244,.94);border-bottom-color:var(--line-soft);box-shadow:0 6px 22px -20px rgba(20,49,42,.9)}
+@supports (backdrop-filter:blur(8px)){.hdr.scrolled{background:rgba(250,248,244,.82);backdrop-filter:saturate(150%) blur(12px)}}
+
+.mark{display:flex;align-items:center;gap:11px;text-decoration:none;min-height:44px}
+.mark svg{width:22px;height:22px;flex:none;transition:transform .5s var(--ease)}
+.mark:hover svg{transform:rotate(90deg)}
+.mark .wm{display:flex;flex-direction:column;line-height:1}
+.mark .wm b{
+  font-family:var(--serif);font-weight:500;font-size:1.06rem;color:var(--ink);
+  letter-spacing:.035em;font-variation-settings:"SOFT" 0,"WONK" 0,"opsz" 40;
+}
+.mark .wm span{font-size:.545rem;letter-spacing:.3em;color:var(--muted);text-transform:uppercase;font-weight:600;margin-top:3px}
+/* the header only sits over the hero photo on small screens */
+@media (max-width:859px){
+  .hdr.on-dark .mark .wm b{color:#FCFBF8}
+  .hdr.on-dark .mark .wm span{color:rgba(252,251,248,.72)}
+  .hdr.on-dark .mark path{stroke:#DCC29B}
+  .hdr.on-dark .btn-p{background:#FCFBF8;color:var(--ink);box-shadow:0 8px 26px -10px rgba(0,0,0,.55)}
+}
+
+.nav{display:none}
+.hdr .btn{min-height:44px;padding:0 18px;font-size:.85rem}
+.hdr-cta{display:inline-flex}
+
+/* ============ hero ============ */
+.hero{position:relative}
+.hero-img{position:relative;margin:0;overflow:hidden;background:var(--sage-2)}
+.hero-img img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:54% 52%}
+.hero-img::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(180deg,rgba(11,32,27,.5) 0%,rgba(11,32,27,.14) 26%,rgba(11,32,27,0) 52%,rgba(11,32,27,.1) 100%);
+}
+.chip{
+  position:absolute;left:var(--pad);bottom:14px;z-index:2;
+  display:inline-flex;align-items:center;gap:8px;
+  background:rgba(250,248,244,.93);color:var(--ink);
+  border-radius:999px;padding:9px 15px;font-size:.79rem;font-weight:600;letter-spacing:.01em;
+  box-shadow:0 8px 24px -16px rgba(0,0,0,.9);
+}
+.chip .st{color:var(--brass-d)}
+.hero-body{padding-block:34px 6px}
+.hero h1{font-size:clamp(2.35rem,8.4vw,3.4rem);margin-bottom:20px}
+.hero h1 .soft{color:var(--brass-d);font-style:italic;margin-right:.11em}
+.hero-body .lede{max-width:44ch}
+.hero-ar{font-size:1.06rem;color:var(--ink-2);margin-bottom:10px;letter-spacing:0;text-align:left}
+.actions{display:flex;flex-wrap:wrap;gap:11px;margin-top:26px}
+.actions .btn{flex:1 1 auto;min-width:0}
+
+/* meta strip */
+.strip{margin-top:38px;border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft)}
+.strip ul{list-style:none;margin:0;padding:0;display:grid}
+.strip li{
+  display:flex;align-items:center;gap:12px;padding:15px 0;
+  border-bottom:1px solid var(--line-soft);font-size:.86rem;color:var(--ink-2);
+}
+.strip li:last-child{border-bottom:0}
+.strip li b{font-weight:600;color:var(--ink)}
+.strip .k{font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);min-width:74px;font-weight:600}
+
+/* ============ generic section ============ */
+.sec{padding:clamp(64px,12vw,120px) 0}
+.sec-sage{background:var(--sage)}
+.sec-head{max-width:56ch}
+.sec-head h2{font-size:clamp(1.85rem,6.2vw,2.7rem);margin-bottom:18px}
+
+/* ============ about ============ */
+.about-grid{display:grid;gap:34px;margin-top:0}
+.about-copy p + p{margin-top:16px}
+.figure{position:relative;margin:0}
+.figure img{width:100%;border-radius:var(--r);object-fit:cover}
+.figure figcaption{margin-top:11px;font-size:.76rem;color:var(--muted);letter-spacing:.01em}
+.about-fig img{aspect-ratio:3/4}
+.about-fig::before{
+  content:"";position:absolute;left:-9px;top:-9px;width:52%;height:44%;
+  border:1px solid var(--brass);border-right:0;border-bottom:0;border-radius:var(--r) 0 0 0;pointer-events:none;
+}
+.points{list-style:none;margin:30px 0 0;padding:0;display:grid;gap:0}
+.points li{padding:17px 0;border-top:1px solid var(--line-soft)}
+.points li:last-child{border-bottom:1px solid var(--line-soft)}
+.points h3{font-family:var(--sans);font-size:.94rem;font-weight:700;letter-spacing:.005em;color:var(--ink);margin-bottom:4px;line-height:1.4}
+.points p{font-size:.87rem;color:var(--muted)}
+
+/* ============ services ============ */
+.svc{list-style:none;margin:36px 0 0;padding:0;display:grid;gap:0}
+.svc li{padding:20px 0;border-top:1px solid var(--line);position:relative;transition:transform .4s var(--ease)}
+.svc li:last-child{border-bottom:1px solid var(--line)}
+.svc li:hover{transform:translateX(4px)}
+.svc .n{
+  font-family:var(--serif);font-size:1.05rem;color:var(--brass);display:block;margin-bottom:7px;
+  font-variation-settings:"SOFT" 0,"WONK" 0,"opsz" 20;letter-spacing:.04em;
+}
+.svc h3{font-size:1.24rem;margin-bottom:6px;letter-spacing:-.01em}
+.svc p{font-size:.88rem;color:var(--muted);max-width:46ch}
+.note{margin-top:26px;font-size:.82rem;color:var(--muted);max-width:52ch}
+
+/* ============ gallery ============ */
+.gal{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:36px}
+.shot{margin:0;position:relative;overflow:hidden;border-radius:var(--r);background:var(--sage-2)}
+.shot img{width:100%;height:100%;object-fit:cover;transition:transform 1.05s var(--ease)}
+.shot:hover img{transform:scale(1.055)}
+.shot figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:26px 14px 12px;
+  font-size:.73rem;line-height:1.35;color:#FBFAF7;letter-spacing:.01em;
+  background:linear-gradient(180deg,rgba(11,32,27,0),rgba(11,32,27,.72));
+}
+.g-a{grid-column:span 2}.g-a img{aspect-ratio:4/3}
+.g-b img{aspect-ratio:3/4}
+.g-c img{aspect-ratio:3/4}
+.g-b img{object-position:50% 34%}
+.g-d{grid-column:span 2}.g-d img{aspect-ratio:16/11}
+
+/* ============ visit ============ */
+.visit-grid{display:grid;gap:38px;margin-top:36px}
+.hours{list-style:none;margin:0;padding:0}
+.hours li{
+  display:flex;align-items:baseline;justify-content:space-between;gap:16px;
+  padding:13px 0;border-bottom:1px solid var(--line-soft);font-size:.92rem;
+}
+.hours li:first-child{border-top:1px solid var(--line-soft)}
+.hours .d{color:var(--ink-2);font-weight:500}
+.hours .t{color:var(--muted);font-variant-numeric:tabular-nums;text-align:right}
+.hours .closed .d{color:var(--muted)}
+.hours .closed .t{color:var(--brass-d);font-weight:600}
+.addr{margin-top:28px}
+.addr .lbl{font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:600;margin-bottom:8px}
+.addr p{color:var(--ink-2);line-height:1.55}
+.addr .ar-line{font-family:var(--arab);color:var(--muted);font-size:.92rem;margin-top:6px;text-align:left}
+.map{border-radius:var(--r);overflow:hidden;border:1px solid var(--line-soft);background:var(--sage-2)}
+.map iframe{width:100%;aspect-ratio:4/3;border:0;display:block}
+
+/* ============ contact ============ */
+.contact{background:var(--ink);color:#E4EBE7;padding:clamp(66px,13vw,124px) 0}
+.contact h2{color:#FCFBF8;font-size:clamp(2rem,7vw,3rem);margin-bottom:18px}
+.contact .eyebrow{color:#DCC29B}
+.contact .eyebrow::before{background:#DCC29B}
+.contact .lede{color:rgba(228,235,231,.86);max-width:46ch}
+.contact .actions{margin-top:30px}
+.cx{list-style:none;margin:46px 0 0;padding:0;display:grid;gap:0}
+.cx li{padding:18px 0;border-top:1px solid rgba(252,251,248,.16)}
+.cx li:last-child{border-bottom:1px solid rgba(252,251,248,.16)}
+.cx .lbl{font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;color:rgba(228,235,231,.6);font-weight:600;margin-bottom:6px}
+.cx a{color:#FCFBF8;text-decoration:none;border-bottom:1px solid rgba(252,251,248,.3);padding-bottom:1px;transition:border-color .3s var(--ease)}
+.cx a:hover{border-color:#DCC29B}
+.cx p{color:#E4EBE7;font-size:.95rem}
+
+/* ============ footer ============ */
+.ftr{background:#0E241E;color:rgba(228,235,231,.72);padding:44px 0 34px;font-size:.82rem}
+.ftr .wrap{display:grid;gap:20px}
+.ftr .mark .wm b{color:#FCFBF8}
+.ftr .mark .wm span{color:rgba(228,235,231,.6)}
+.ftr .mark path{stroke:#DCC29B}
+.ftr-b{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;justify-content:space-between}
+.credit{text-transform:none;letter-spacing:normal}
+.credit a{color:#FCFBF8;text-decoration:none;border-bottom:1px solid rgba(220,194,155,.5);text-transform:none;letter-spacing:normal;transition:border-color .3s var(--ease)}
+.credit a:hover{border-color:#DCC29B}
+
+/* ============ mobile dock ============ */
+.dock{
+  position:fixed;left:0;right:0;bottom:0;z-index:70;
+  padding:10px var(--pad) calc(10px + env(safe-area-inset-bottom));
+  background:rgba(250,248,244,.9);border-top:1px solid var(--line-soft);
+  transition:transform .45s var(--ease);
+}
+@supports (backdrop-filter:blur(8px)){.dock{background:rgba(250,248,244,.8);backdrop-filter:saturate(150%) blur(12px)}}
+.dock .btn{width:100%;min-height:50px}
+.js .dock{transform:translateY(130%)}
+.js .dock.show{transform:translateY(0)}
+
+/* ============ reveal ============ */
+.js .rv{opacity:0;transform:translateY(20px);transition:opacity .8s var(--ease),transform .8s var(--ease);transition-delay:var(--d,0ms)}
+.js .rv.in{opacity:1;transform:none}
+.js .hero-an{animation:heroUp .95s var(--ease) both;animation-delay:var(--d,0ms)}
+@keyframes heroUp{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.js .hero-img img{animation:heroScale 1.5s var(--ease) both}
+@keyframes heroScale{from{opacity:0;transform:scale(1.06)}to{opacity:1;transform:none}}
+
+/* ============ breakpoints ============ */
+@media (max-width:859px){
+  body{padding-bottom:76px}
+}
+@media (min-width:600px){
+  :root{--pad:32px}
+  .actions .btn{flex:0 0 auto}
+  .strip ul{grid-template-columns:repeat(3,1fr);gap:0}
+  .strip li{border-bottom:0;justify-content:flex-start;padding:18px 0}
+  .strip li + li{border-left:1px solid var(--line-soft);padding-left:26px}
+  .strip li{padding-right:20px;display:block}
+  .strip .k{display:block;margin-bottom:5px}
+  .svc{grid-template-columns:1fr 1fr;column-gap:44px}
+  .cx{grid-template-columns:repeat(3,1fr);column-gap:32px}
+  .cx li:last-child{border-bottom:0}
+  .cx li{border-bottom:1px solid rgba(252,251,248,.16)}
+}
+@media (min-width:860px){
+  :root{--hdr:74px;--pad:40px}
+  .dock{display:none}
+  .nav{display:flex;align-items:center;gap:30px}
+  .nav a{
+    text-decoration:none;font-size:.85rem;font-weight:500;color:var(--ink-2);
+    position:relative;padding:6px 0;transition:color .3s var(--ease);
+  }
+  .nav a::after{
+    content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--brass);
+    transform:scaleX(0);transform-origin:left;transition:transform .4s var(--ease);
+  }
+  .nav a:hover{color:var(--ink)}
+  .nav a:hover::after{transform:scaleX(1)}
+
+  .hero{padding-top:0;min-height:100svh;display:grid;grid-template-columns:1fr 1fr;align-items:stretch}
+  .hero-img{order:2;height:100%}
+  .hero-img img{height:100%;width:100%;aspect-ratio:auto;min-height:100svh}
+  .hero-img::after{background:linear-gradient(90deg,rgba(250,248,244,.35) 0%,rgba(11,32,27,0) 26%,rgba(11,32,27,.16) 100%)}
+  .chip{left:auto;right:32px;bottom:32px}
+  .hero-inner{
+    order:1;display:flex;flex-direction:column;justify-content:center;
+    padding:calc(var(--hdr) + 40px) clamp(40px,4.6vw,68px) 46px;max-width:none;
+  }
+  .hero-inner > .wrap{padding-inline:0;max-width:none;margin:0;padding-block:0}
+  .hero h1{font-size:clamp(2.9rem,4.1vw,4.05rem)}
+  .strip{margin-top:44px;border-bottom:0}
+  .strip ul{grid-template-columns:1fr 1fr}
+  .strip li:nth-child(3){grid-column:span 2;border-left:0;padding-left:0;border-top:1px solid var(--line-soft)}
+
+  .about-grid{grid-template-columns:1.05fr .82fr;gap:clamp(48px,6vw,88px);align-items:start}
+  .about-fig{position:sticky;top:calc(var(--hdr) + 32px)}
+  .points{grid-template-columns:1fr}
+  .svc{column-gap:60px}
+  .svc h3{font-size:1.32rem}
+  .gal{grid-template-columns:repeat(4,1fr);gap:14px}
+  .g-a{grid-column:span 2}.g-a img{aspect-ratio:3/2}
+  .g-b{grid-column:span 1}.g-b img{aspect-ratio:3/4}
+  .g-c{grid-column:span 1}.g-c img{aspect-ratio:3/4}
+  .g-d{grid-column:span 4}.g-d img{aspect-ratio:8/3;object-position:50% 56%}
+  .shot figcaption{font-size:.78rem;padding:34px 18px 15px}
+  .visit-grid{grid-template-columns:.86fr 1.14fr;gap:clamp(44px,5vw,76px);align-items:start}
+  .map iframe{aspect-ratio:16/12}
+  .sec-head h2{font-size:clamp(2.4rem,3.4vw,3.1rem)}
+  .contact-grid{display:grid;grid-template-columns:1fr .9fr;gap:clamp(48px,6vw,90px);align-items:end}
+  .contact .cx{margin-top:0;grid-template-columns:1fr}
+  .contact .cx li:first-child{border-top:0}
+  .ftr .wrap{grid-template-columns:1fr;gap:26px}
+}
+@media (min-width:1100px){
+  .svc{grid-template-columns:repeat(2,1fr)}
+}
+
+/* ============ reduced motion ============ */
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{
+    animation-duration:.001ms!important;animation-iteration-count:1!important;
+    transition-duration:.001ms!important;transition-delay:0ms!important;scroll-behavior:auto!important;
+  }
+  .js .rv{opacity:1!important;transform:none!important}
+  .js .dock{transform:none!important}
+  .shot:hover img{transform:none}
+}
+</style>
+</head>
+<body>
+
+<header class="hdr on-dark" id="hdr">
+  <div class="wrap">
+    <a class="mark" href="#top" aria-label="Al Almas Dental Clinic — home">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path d="M12 3.2 21 9.6 12 20.8 3 9.6z" fill="none" stroke="#B08553" stroke-width="1.2" stroke-linejoin="round"/>
+        <path d="M3 9.6h18M12 3.2 8.6 9.6 12 20.8 15.4 9.6z" fill="none" stroke="#B08553" stroke-width=".8" stroke-linejoin="round"/>
+      </svg>
+      <span class="wm"><b>Al Almas</b><span>Dental Clinic</span></span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="#about">The clinic</a>
+      <a href="#services">Treatments</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#visit">Visit</a>
+    </nav>
+    <a class="btn btn-p hdr-cta" href="https://wa.me/971542559009" target="_blank" rel="noopener">Book</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" aria-labelledby="hero-h">
+    <figure class="hero-img">
+      <img src="assets/treatment-room-1280.jpg"
+           srcset="assets/treatment-room-560.jpg 560w, assets/treatment-room-900.jpg 900w, assets/treatment-room-1280.jpg 1280w"
+           sizes="(min-width:860px) 50vw, 100vw"
+           width="1280" height="854" alt="A treatment room at Al Almas Dental Clinic: a dental chair and overhead light beside a curved wall of windows looking over Ajman."
+           fetchpriority="high" decoding="async">
+      <p class="chip"><span class="st" aria-hidden="true">★</span> 4.9 on Google</p>
+    </figure>
+
+    <div class="hero-inner">
+      <div class="wrap hero-body">
+        <p class="eyebrow hero-an" style="--d:60ms">Al Rashidiya 1 &middot; Ajman, UAE</p>
+        <p class="hero-ar hero-an" style="--d:110ms"><span class="ar" lang="ar" dir="rtl">عيادة الالماس للأسنان</span></p>
+        <h1 id="hero-h" class="hero-an" style="--d:170ms">Dental care in a calm, <span class="soft">light-filled</span> clinic.</h1>
+        <p class="lede hero-an" style="--d:250ms">Al Almas Dental Clinic — everyday dentistry for adults and children on Sheikh Rashid Bin Abdul Aziz Street, Al Rashidiya 1, Ajman.</p>
+        <div class="actions hero-an" style="--d:330ms">
+          <a class="btn btn-p" href="https://wa.me/971542559009" target="_blank" rel="noopener">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.86 9.86 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2m0 1.67c2.2 0 4.27.86 5.83 2.42a8.2 8.2 0 0 1 2.41 5.82c0 4.54-3.7 8.24-8.25 8.24a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.11.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24m-4.5 4.4c-.21 0-.55.08-.84.39-.29.31-1.1 1.08-1.1 2.63s1.13 3.05 1.29 3.26c.16.21 2.22 3.39 5.38 4.74.75.32 1.34.52 1.8.66.76.24 1.45.21 1.99.13.61-.09 1.87-.76 2.13-1.5.26-.74.26-1.37.19-1.5-.08-.13-.29-.21-.6-.36-.31-.16-1.87-.92-2.16-1.03-.29-.1-.5-.16-.71.16-.21.31-.81 1.03-.99 1.24-.19.21-.37.24-.68.08-.31-.16-1.33-.49-2.53-1.56-.94-.83-1.57-1.86-1.75-2.17-.19-.31-.02-.48.13-.64.14-.14.31-.36.47-.55.16-.19.21-.32.31-.53.11-.21.05-.4-.02-.55-.08-.16-.7-1.72-.98-2.35-.24-.56-.49-.57-.71-.58h-.62Z"/></svg>
+            Book on WhatsApp
+          </a>
+          <a class="btn btn-s" href="tel:+971542559009">Call +971 54 255 9009</a>
+        </div>
+
+        <div class="strip hero-an" style="--d:410ms">
+          <ul>
+            <li><span class="k">Rating</span><b>4.9 &#9733; on Google</b></li>
+            <li><span class="k">Open</span><b>Sat&ndash;Thu &middot; 2:00&ndash;10:00&nbsp;PM</b></li>
+            <li><span class="k">Where</span><b>Al Rashidiya 1, Ajman</b></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="sec" id="about" aria-labelledby="about-h">
+    <div class="wrap">
+      <div class="about-grid">
+        <div class="about-copy">
+          <p class="eyebrow rv">The clinic <span class="sep" aria-hidden="true">/</span> <span class="ar" lang="ar" dir="rtl">عن العيادة</span></p>
+          <h2 id="about-h" class="rv" style="--d:60ms">Bright rooms, a quiet waiting area, and the city just outside the window.</h2>
+          <div class="rv" style="--d:120ms">
+            <p class="lede" style="margin-top:20px">Al Almas Dental Clinic sits on an upper floor in Al Rashidiya 1, Ajman. The treatment rooms are wrapped in glass, so daylight — and a long view across the city — comes with the chair.</p>
+            <p style="margin-top:16px">The waiting area is kept calm and unhurried, and there is a separate consultation room with a desk and chairs, so questions can be answered properly before any treatment begins.</p>
+            <p style="margin-top:16px">Appointments run in the afternoon and evening, Saturday through Thursday. The simplest way to arrange one is a message on WhatsApp.</p>
+          </div>
+          <ul class="points">
+            <li class="rv"><h3>Daylit treatment rooms</h3><p>Windows on two sides, with the Ajman skyline beyond.</p></li>
+            <li class="rv" style="--d:70ms"><h3>A separate consultation room</h3><p>A desk and chairs — space to talk before anything begins.</p></li>
+            <li class="rv" style="--d:140ms"><h3>Evening appointments</h3><p>Open 2:00 to 10:00&nbsp;PM, Saturday to Thursday.</p></li>
+          </ul>
+        </div>
+        <figure class="figure about-fig rv" style="--d:100ms">
+          <img src="assets/chair-detail-700.jpg"
+               srcset="assets/chair-detail-480.jpg 480w, assets/chair-detail-700.jpg 700w, assets/chair-detail-1000.jpg 1000w"
+               sizes="(min-width:860px) 42vw, 100vw"
+               width="700" height="1050" loading="lazy" decoding="async"
+               alt="Close view of the dental chair headrest and the operating light, with high-rise buildings visible through the window behind.">
+          <figcaption>The treatment unit, beside the window.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section class="sec sec-sage" id="services" aria-labelledby="svc-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow rv">Treatments <span class="sep" aria-hidden="true">/</span> <span class="ar" lang="ar" dir="rtl">الخدمات</span></p>
+        <h2 id="svc-h" class="rv" style="--d:60ms">Everyday dentistry, done carefully.</h2>
+        <p class="lede rv" style="--d:120ms">General and restorative treatment for adults and children. If you are not sure what you need, send a message and describe the problem.</p>
+      </div>
+      <ul class="svc">
+        <li class="rv"><span class="n">01</span><h3>General dentistry &amp; check-ups</h3><p>Routine examinations and everyday dental care for adults and children.</p></li>
+        <li class="rv" style="--d:60ms"><span class="n">02</span><h3>Cleaning &amp; hygiene</h3><p>Scaling and polishing to keep teeth and gums in good condition.</p></li>
+        <li class="rv" style="--d:120ms"><span class="n">03</span><h3>Fillings &amp; restorations</h3><p>Repairing decayed or damaged teeth and restoring their shape.</p></li>
+        <li class="rv" style="--d:60ms"><span class="n">04</span><h3>Crowns &amp; bridges</h3><p>Rebuilding a broken tooth, or replacing a missing one with fixed bridgework.</p></li>
+        <li class="rv" style="--d:120ms"><span class="n">05</span><h3>Root canal treatment</h3><p>Treating an infected or inflamed tooth to relieve the pain and keep the tooth.</p></li>
+        <li class="rv" style="--d:60ms"><span class="n">06</span><h3>Teeth whitening</h3><p>Lightening the natural shade of the teeth.</p></li>
+        <li class="rv" style="--d:120ms"><span class="n">07</span><h3>Dentures</h3><p>Removable replacements for missing teeth, full or partial.</p></li>
+        <li class="rv" style="--d:60ms"><span class="n">08</span><h3>Children&rsquo;s dentistry</h3><p>Check-ups and gentle treatment for younger patients.</p></li>
+      </ul>
+      <p class="note rv">To ask about a treatment that isn&rsquo;t listed here, message the clinic on WhatsApp and we&rsquo;ll let you know.</p>
+    </div>
+  </section>
+
+  <!-- ============ GALLERY ============ -->
+  <section class="sec" id="gallery" aria-labelledby="gal-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow rv">Inside <span class="sep" aria-hidden="true">/</span> <span class="ar" lang="ar" dir="rtl">جولة</span></p>
+        <h2 id="gal-h" class="rv" style="--d:60ms">A look around the clinic.</h2>
+      </div>
+      <div class="gal">
+        <figure class="shot g-a rv">
+          <img src="assets/treatment-room-900.jpg"
+               srcset="assets/treatment-room-560.jpg 560w, assets/treatment-room-900.jpg 900w, assets/treatment-room-1280.jpg 1280w"
+               sizes="(min-width:600px) 50vw, 100vw"
+               width="900" height="600" loading="lazy" decoding="async"
+               alt="Treatment room with a dental chair, overhead light and equipment cabinet in front of curved windows.">
+          <figcaption>Treatment room, with the Ajman skyline through the windows.</figcaption>
+        </figure>
+        <figure class="shot g-b rv" style="--d:60ms">
+          <img src="assets/chair-detail-480.jpg"
+               srcset="assets/chair-detail-480.jpg 480w, assets/chair-detail-700.jpg 700w"
+               sizes="(min-width:600px) 25vw, 50vw"
+               width="480" height="720" loading="lazy" decoding="async"
+               alt="Detail of the dental chair headrest and the operating light arm.">
+          <figcaption>The chair and operating light.</figcaption>
+        </figure>
+        <figure class="shot g-c rv" style="--d:120ms">
+          <img src="assets/consultation-room-560.jpg"
+               srcset="assets/consultation-room-560.jpg 560w, assets/consultation-room-900.jpg 900w"
+               sizes="(min-width:600px) 25vw, 50vw"
+               width="560" height="374" loading="lazy" decoding="async"
+               alt="Consultation room with a desk, monitor, chairs, framed certificates on a sage-green wall and a yellow armchair.">
+          <figcaption>Consultation room.</figcaption>
+        </figure>
+        <figure class="shot g-d rv" style="--d:60ms">
+          <img src="assets/waiting-area-700.jpg"
+               srcset="assets/waiting-area-480.jpg 480w, assets/waiting-area-700.jpg 700w, assets/waiting-area-936.jpg 936w"
+               sizes="(min-width:600px) 50vw, 100vw"
+               width="700" height="669" loading="lazy" decoding="async"
+               alt="Waiting area with a row of black tub chairs along a cream wall and a glass partition.">
+          <figcaption>Waiting area.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ VISIT ============ -->
+  <section class="sec sec-sage" id="visit" aria-labelledby="visit-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow rv">Visit <span class="sep" aria-hidden="true">/</span> <span class="ar" lang="ar" dir="rtl">الزيارة</span></p>
+        <h2 id="visit-h" class="rv" style="--d:60ms">Opening hours &amp; directions.</h2>
+      </div>
+      <div class="visit-grid">
+        <div class="rv" style="--d:60ms">
+          <ul class="hours">
+            <li><span class="d">Saturday</span><span class="t">2:00&ndash;10:00&nbsp;PM</span></li>
+            <li><span class="d">Sunday</span><span class="t">2:00&ndash;10:00&nbsp;PM</span></li>
+            <li><span class="d">Monday</span><span class="t">2:00&ndash;10:00&nbsp;PM</span></li>
+            <li><span class="d">Tuesday</span><span class="t">2:00&ndash;10:00&nbsp;PM</span></li>
+            <li><span class="d">Wednesday</span><span class="t">2:00&ndash;10:00&nbsp;PM</span></li>
+            <li><span class="d">Thursday</span><span class="t">2:00&ndash;10:00&nbsp;PM</span></li>
+            <li class="closed"><span class="d">Friday</span><span class="t">Closed</span></li>
+          </ul>
+          <div class="addr">
+            <p class="lbl">Address</p>
+            <p>Sheikh Rashid Bin Abdul Aziz St,<br>Al Rashidiya 1, Ajman,<br>United Arab Emirates</p>
+            <p class="ar-line"><span class="ar" lang="ar" dir="rtl">شارع الشيخ راشد بن عبد العزيز &mdash; الراشدية 1، عجمان</span></p>
+          </div>
+          <div class="actions">
+            <a class="btn btn-s" href="https://maps.google.com/?cid=17337318265156940666" target="_blank" rel="noopener">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+              Get directions
+            </a>
+          </div>
+        </div>
+        <div class="map rv" style="--d:120ms">
+          <iframe src="https://maps.google.com/maps?q=25.394029699999997,55.4543046&amp;z=17&amp;hl=en&amp;output=embed"
+                  title="Map showing Al Almas Dental Clinic in Al Rashidiya 1, Ajman"
+                  loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="contact" id="contact" aria-labelledby="c-h">
+    <div class="wrap">
+      <div class="contact-grid">
+        <div>
+          <p class="eyebrow rv">Appointments <span class="sep" aria-hidden="true">/</span> <span class="ar" lang="ar" dir="rtl">الحجز</span></p>
+          <h2 id="c-h" class="rv" style="--d:60ms">Book an appointment.</h2>
+          <p class="lede rv" style="--d:120ms">Send a message on WhatsApp with the day and time that suit you, or call the clinic during opening hours.</p>
+          <div class="actions rv" style="--d:180ms">
+            <a class="btn btn-l" href="https://wa.me/971542559009" target="_blank" rel="noopener">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.86 9.86 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2m0 1.67c2.2 0 4.27.86 5.83 2.42a8.2 8.2 0 0 1 2.41 5.82c0 4.54-3.7 8.24-8.25 8.24a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.11.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24m-4.5 4.4c-.21 0-.55.08-.84.39-.29.31-1.1 1.08-1.1 2.63s1.13 3.05 1.29 3.26c.16.21 2.22 3.39 5.38 4.74.75.32 1.34.52 1.8.66.76.24 1.45.21 1.99.13.61-.09 1.87-.76 2.13-1.5.26-.74.26-1.37.19-1.5-.08-.13-.29-.21-.6-.36-.31-.16-1.87-.92-2.16-1.03-.29-.1-.5-.16-.71.16-.21.31-.81 1.03-.99 1.24-.19.21-.37.24-.68.08-.31-.16-1.33-.49-2.53-1.56-.94-.83-1.57-1.86-1.75-2.17-.19-.31-.02-.48.13-.64.14-.14.31-.36.47-.55.16-.19.21-.32.31-.53.11-.21.05-.4-.02-.55-.08-.16-.7-1.72-.98-2.35-.24-.56-.49-.57-.71-.58h-.62Z"/></svg>
+              Book on WhatsApp
+            </a>
+            <a class="btn btn-o" href="tel:+971542559009">Call +971 54 255 9009</a>
+          </div>
+        </div>
+        <ul class="cx">
+          <li class="rv"><p class="lbl">Phone &amp; WhatsApp</p><p><a href="tel:+971542559009">+971 54 255 9009</a></p></li>
+          <li class="rv" style="--d:60ms"><p class="lbl">Address</p><p>Sheikh Rashid Bin Abdul Aziz St, Al Rashidiya 1, Ajman, UAE</p></li>
+          <li class="rv" style="--d:120ms"><p class="lbl">Hours</p><p>Saturday&ndash;Thursday, 2:00&ndash;10:00&nbsp;PM &middot; Friday closed</p></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="ftr">
+  <div class="wrap">
+    <a class="mark" href="#top" aria-label="Al Almas Dental Clinic — back to top">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path d="M12 3.2 21 9.6 12 20.8 3 9.6z" fill="none" stroke="#DCC29B" stroke-width="1.2" stroke-linejoin="round"/>
+        <path d="M3 9.6h18M12 3.2 8.6 9.6 12 20.8 15.4 9.6z" fill="none" stroke="#DCC29B" stroke-width=".8" stroke-linejoin="round"/>
+      </svg>
+      <span class="wm"><b>Al Almas</b><span>Dental Clinic</span></span>
+    </a>
+    <div class="ftr-b">
+      <p>Sheikh Rashid Bin Abdul Aziz St, Al Rashidiya 1, Ajman, United Arab Emirates &middot; <a href="tel:+971542559009" style="color:inherit">+971 54 255 9009</a></p>
+      <p class="credit"><a href="https://www.aro.solutions" target="_blank" rel="noopener">Demo by ARO Solutions</a></p>
+    </div>
+  </div>
+</footer>
+
+<div class="dock" id="dock">
+  <a class="btn btn-p" href="https://wa.me/971542559009" target="_blank" rel="noopener">
+    <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.86 9.86 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2m0 1.67c2.2 0 4.27.86 5.83 2.42a8.2 8.2 0 0 1 2.41 5.82c0 4.54-3.7 8.24-8.25 8.24a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.11.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24m-4.5 4.4c-.21 0-.55.08-.84.39-.29.31-1.1 1.08-1.1 2.63s1.13 3.05 1.29 3.26c.16.21 2.22 3.39 5.38 4.74.75.32 1.34.52 1.8.66.76.24 1.45.21 1.99.13.61-.09 1.87-.76 2.13-1.5.26-.74.26-1.37.19-1.5-.08-.13-.29-.21-.6-.36-.31-.16-1.87-.92-2.16-1.03-.29-.1-.5-.16-.71.16-.21.31-.81 1.03-.99 1.24-.19.21-.37.24-.68.08-.31-.16-1.33-.49-2.53-1.56-.94-.83-1.57-1.86-1.75-2.17-.19-.31-.02-.48.13-.64.14-.14.31-.36.47-.55.16-.19.21-.32.31-.53.11-.21.05-.4-.02-.55-.08-.16-.7-1.72-.98-2.35-.24-.56-.49-.57-.71-.58h-.62Z"/></svg>
+    Book an appointment on WhatsApp
+  </a>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var rv = document.querySelectorAll(".rv");
+  function showAll(){ for (var i=0;i<rv.length;i++) rv[i].classList.add("in"); }
+
+  if ("IntersectionObserver" in window){
+    var io = new IntersectionObserver(function(entries){
+      for (var i=0;i<entries.length;i++){
+        if (entries[i].isIntersecting){
+          entries[i].target.classList.add("in");
+          io.unobserve(entries[i].target);
+        }
+      }
+    }, { rootMargin: "0px 0px -6% 0px", threshold: 0 });
+    for (var i=0;i<rv.length;i++) io.observe(rv[i]);
+  } else {
+    showAll();
+  }
+
+  // Safety net: nothing may ever stay invisible.
+  window.addEventListener("pagehide", showAll);
+  window.addEventListener("beforeprint", showAll);
+
+  var hdr = document.getElementById("hdr");
+  var dock = document.getElementById("dock");
+  var hero = document.querySelector(".hero-img");
+  var ticking = false;
+
+  function onScroll(){
+    var y = window.pageYOffset || document.documentElement.scrollTop || 0;
+    if (y > 12) hdr.classList.add("scrolled"); else hdr.classList.remove("scrolled");
+
+    // header sits over the hero image only while the image is behind it
+    var overDark = hero ? (hero.getBoundingClientRect().bottom > 40 && y <= 12) : false;
+    if (overDark) hdr.classList.add("on-dark"); else hdr.classList.remove("on-dark");
+
+    if (dock){
+      if (y > 420) dock.classList.add("show"); else dock.classList.remove("show");
+    }
+    ticking = false;
+  }
+  function req(){ if (!ticking){ ticking = true; window.requestAnimationFrame(onScroll); } }
+  window.addEventListener("scroll", req, { passive: true });
+  window.addEventListener("resize", req, { passive: true });
+  onScroll();
+})();
+</script>
+</body>
+</html>
